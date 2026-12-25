@@ -73,7 +73,10 @@ export default function Sidebar() {
 
         {/* More button */}
         <button
-          onClick={() => setDrawerOpen(true)}
+          onClick={() => setDrawerOpen(prev => !prev)}
+          aria-label={t.more ?? 'More'}
+          aria-expanded={drawerOpen}
+          aria-haspopup="dialog"
           className={`flex flex-col items-center gap-0.5 ${moreActive ? 'text-maya-gold' : 'text-maya-muted'}`}
         >
           <span className="text-xl">☰</span>
