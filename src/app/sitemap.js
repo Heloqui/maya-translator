@@ -1,6 +1,8 @@
 import { SITE_URL } from '@/lib/site'
 import { getInscriptions } from '@/lib/data'
 
+export const dynamic = 'force-static'
+
 export default function sitemap() {
   const staticRoutes = [
     { path: '', priority: 1, changeFrequency: 'weekly' },

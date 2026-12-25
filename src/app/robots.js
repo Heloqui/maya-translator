@@ -1,5 +1,7 @@
 import { SITE_URL } from '@/lib/site'
 
+export const dynamic = 'force-static'
+
 const COMMON_RULES = { allow: '/' }
 
 export default function robots() {
