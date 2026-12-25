@@ -1,4 +1,5 @@
 {
+  "id": "/",
   "name": "Maya Glyphs — Traductor de Jeroglíficos Mayas",
   "short_name": "Maya Glyphs",
   "description": "Interactive Maya hieroglyphic translator with syllabary, dictionary, calendar, inscriptions and archaeological sites map",
@@ -19,11 +20,11 @@
   ],
   "screenshots": [
     {
-      "src": "/icons/icon-512.png",
-      "sizes": "512x512",
+      "src": "/icons/screenshot-mobile.png",
+      "sizes": "390x844",
       "type": "image/png",
       "form_factor": "narrow",
-      "label": "Maya Glyphs"
+      "label": "Maya Glyphs home screen"
     }
   ]
 }
