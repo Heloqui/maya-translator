@@ -91,6 +91,7 @@ const STRINGS = {
     numeralReference: 'Numerales Mayas (0-19)',
     // Sidebar
     home: 'Inicio',
+    more: 'Más',
     // Modes
     explorador: 'Explorador',
     estudiante: 'Estudiante',
@@ -259,6 +260,7 @@ const STRINGS = {
     calculator: 'Maya Calculator',
     numeralReference: 'Maya Numerals (0-19)',
     home: 'Home',
+    more: 'More',
     explorador: 'Explorer',
     estudiante: 'Student',
     investigador: 'Researcher',
